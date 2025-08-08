@@ -1,0 +1,11 @@
+﻿# Archivos y carpetas de Visual Studio
+.vs/
+*.user
+*.suo
+
+# Binarios y obj
+bin/
+obj/
+
+# Otros
+*.log
